@@ -4,7 +4,6 @@
 # Object-Oriented Java Programming Lab
 **Course Code: 26CS3PLOPL · B.M.S. College of Engineering, Bengaluru**
 
-![Java](https://img.shields.io/badge/Java-21-orange) ![Programs](https://img.shields.io/badge/Programs-12-blue) ![IDE](https://img.shields.io/badge/IDE-jGRASP-green)
 
 </div>
 
