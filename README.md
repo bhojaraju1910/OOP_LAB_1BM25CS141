@@ -1,6 +1,3 @@
-Here is the updated Markdown with all Source lines removed, while keeping the program headings and output images.
-
-markdown
 
 
 <div align="center">
