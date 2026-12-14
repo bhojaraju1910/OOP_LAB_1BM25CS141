@@ -9,7 +9,7 @@
 
 ---
 
-> Each folder holds the source code and a console output image (`output.png`).
+
 
 <a id="program01_student_details"></a>
 ### Program 1: Student Details
