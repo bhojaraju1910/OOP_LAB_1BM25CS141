@@ -146,6 +146,6 @@
 
 <div align="center">
 
-Made with Java · Happy coding!
+
 
 </div>
